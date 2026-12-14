@@ -1,6 +1,6 @@
 # Boox Settings
 
-A very small app that opens the standard Android Settings screen on Boox e-readers, where the Boox menus do not offer a way to reach it.
+An app that opens the standard Android Settings screen on Boox e-readers, where the Boox menus do not offer a way to reach it.
 
 Tap the icon, Android Settings opens and the app closes itself.
 
